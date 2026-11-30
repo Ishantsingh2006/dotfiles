@@ -24,7 +24,7 @@ files = ["noctalia.toml"]
 # https://docs.noctalia.dev/umbriel/configuration/#general
 #
 [general]
-autostart = ["noctalia"]
+autostart = ["noctalia","zen-browser"]
 mod_key = "Super"
 xwayland = false
 show_cheatsheet = false
