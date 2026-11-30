@@ -45,6 +45,5 @@ wget
 wireplumber
 wl-clipboard
 wpa_supplicant
-xdg-desktop-portal-gtk
 yazi
 zed
