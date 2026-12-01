@@ -45,6 +45,9 @@
     "C++": {
       "language_servers": ["clangd"],
       "format_on_save": "on",
+      "code_actions_on_format": {
+        "source.organizeImports": true
+      },
       "tab_size": 2
     }
   },
