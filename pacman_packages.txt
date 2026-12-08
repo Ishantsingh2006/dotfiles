@@ -38,6 +38,7 @@ tlp-pd
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-liberation
+umbriel
 upower
 vulkan-radeon
 vulkan-tools
